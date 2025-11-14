@@ -1,0 +1,25 @@
+{
+  "name": "queuectl",
+  "version": "0.1.0",
+  "description": "CLI-based background job queue with workers, retries, and DLQ",
+  "main": "src/index.js",
+  "bin": {
+    "queuectl": "./bin/queuectl.js"
+  },
+  "scripts": {
+    "test": "node scripts/test-basic.js",
+    "demo": "node scripts/demo.js",
+    "lint": "echo \"No lint configured\""
+  },
+  "keywords": [
+    "queue",
+    "cli",
+    "background-jobs"
+  ],
+  "author": "Mayank Patel",
+  "dependencies": {
+    "better-sqlite3": "^12.4.1",
+    "commander": "^14.0.2",
+    "uuid": "^13.0.0"
+  }
+}

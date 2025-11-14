@@ -1,0 +1,14 @@
+node_modules/
+.npm-cache/
+coverage/
+dist/
+.DS_Store
+*.log
+queuectl.db
+*.sqlite
+*.db
+.tmp/
+.env
+queuectl-demo/
+.queuectl/
+data/
